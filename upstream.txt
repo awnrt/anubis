@@ -1,3 +1,3 @@
 repo=https://github.com/TecharoHQ/anubis.git
 release=v1.29.1
-commit=1406dbc9126ea59e914de0549578a63e302057a6
+commit=6b8821cd4ee0c426b8f3cad4c64662050de0ed29
